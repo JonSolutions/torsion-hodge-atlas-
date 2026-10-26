@@ -1,0 +1,1029 @@
+{
+  "atlas_01": {
+    "metric_1": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "energy": 25
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "energy": 25
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          4,
+          3
+        ],
+        "energy": 211
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "energy": 25
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ],
+    "metric_2": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "energy": 47
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "energy": 47
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          4,
+          3
+        ],
+        "energy": 394
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "energy": 47
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ],
+    "metric_3": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "energy": 63
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "energy": 63
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          3
+        ],
+        "energy": 607
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "energy": 63
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ]
+  },
+  "atlas_02": {
+    "metric_1": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "energy": 69
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          -1,
+          -1,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        "energy": 237
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          -1,
+          -1,
+          2,
+          3,
+          0,
+          -1,
+          -1
+        ],
+        "energy": 569
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "energy": 69
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ],
+    "metric_2": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "energy": 25
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "energy": 100
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          -1,
+          -1,
+          2,
+          3,
+          0,
+          -1,
+          -1
+        ],
+        "energy": 252
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "energy": 25
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ],
+    "metric_3": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "energy": 46
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "energy": 184
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          0,
+          0,
+          3,
+          3,
+          0,
+          -1,
+          -1
+        ],
+        "energy": 442
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "energy": 46
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ]
+  },
+  "atlas_03": {
+    "metric_1": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          -2,
+          1,
+          -1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": 225
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          -2,
+          1,
+          -1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": 225
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          -6,
+          3,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "energy": 1278
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          -2,
+          1,
+          -1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": 225
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ],
+    "metric_2": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          -2,
+          1,
+          -1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": 183
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          -2,
+          1,
+          -1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": 183
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          -6,
+          3,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "energy": 987
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          -2,
+          1,
+          -1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": 183
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ],
+    "metric_3": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          -2,
+          1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "energy": 142
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          -2,
+          1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "energy": 142
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          -6,
+          3,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "energy": 841
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          -2,
+          1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "energy": 142
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ]
+  },
+  "atlas_04": {
+    "metric_1": [
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          0
+        ],
+        "energy": 0
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ],
+    "metric_2": [
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          0
+        ],
+        "energy": 0
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ],
+    "metric_3": [
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          0
+        ],
+        "energy": 0
+      },
+      {
+        "name": "free_mixture",
+        "coefficients": null,
+        "energy": null
+      },
+      {
+        "name": "free_combo",
+        "coefficients": null,
+        "energy": null
+      }
+    ]
+  },
+  "atlas_05": {
+    "metric_1": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "energy": 303
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "energy": 303
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          0,
+          -4,
+          0,
+          0,
+          4,
+          -5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          13,
+          0,
+          0
+        ],
+        "energy": 5731
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "energy": 303
+      },
+      {
+        "name": "zero_cycle",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": 0
+      }
+    ],
+    "metric_2": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "energy": 232
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "energy": 232
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          0,
+          -4,
+          0,
+          0,
+          4,
+          -5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          13,
+          0,
+          0
+        ],
+        "energy": 4446
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "energy": 232
+      },
+      {
+        "name": "zero_cycle",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": 0
+      }
+    ],
+    "metric_3": [
+      {
+        "name": "torsion_generator",
+        "coefficients": [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "energy": 333
+      },
+      {
+        "name": "twice_torsion",
+        "coefficients": [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "energy": 333
+      },
+      {
+        "name": "mixed_torsion",
+        "coefficients": [
+          0,
+          -4,
+          0,
+          0,
+          4,
+          -5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          13,
+          0,
+          0
+        ],
+        "energy": 6228
+      },
+      {
+        "name": "boundary_class",
+        "coefficients": [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "energy": 333
+      },
+      {
+        "name": "zero_cycle",
+        "coefficients": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": 0
+      }
+    ]
+  }
+}

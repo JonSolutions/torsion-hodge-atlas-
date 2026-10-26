@@ -1,0 +1,83 @@
+{
+  "atlas_01": {
+    "homology": {
+      "free_rank": 2,
+      "torsion": [
+        2,
+        6
+      ]
+    },
+    "class_orders": {
+      "torsion_generator": 2,
+      "twice_torsion": 1,
+      "mixed_torsion": 6,
+      "boundary_class": 1,
+      "free_mixture": "infinite",
+      "free_combo": "infinite"
+    }
+  },
+  "atlas_02": {
+    "homology": {
+      "free_rank": 3,
+      "torsion": [
+        3,
+        9
+      ]
+    },
+    "class_orders": {
+      "torsion_generator": 3,
+      "twice_torsion": 3,
+      "mixed_torsion": 9,
+      "boundary_class": 1,
+      "free_mixture": "infinite",
+      "free_combo": "infinite"
+    }
+  },
+  "atlas_03": {
+    "homology": {
+      "free_rank": 3,
+      "torsion": [
+        4,
+        12,
+        60
+      ]
+    },
+    "class_orders": {
+      "torsion_generator": 4,
+      "twice_torsion": 2,
+      "mixed_torsion": 12,
+      "boundary_class": 1,
+      "free_mixture": "infinite",
+      "free_combo": "infinite"
+    }
+  },
+  "atlas_04": {
+    "homology": {
+      "free_rank": 9,
+      "torsion": []
+    },
+    "class_orders": {
+      "boundary_class": 1,
+      "free_mixture": "infinite",
+      "free_combo": "infinite"
+    }
+  },
+  "atlas_05": {
+    "homology": {
+      "free_rank": 0,
+      "torsion": [
+        2,
+        10,
+        70,
+        490
+      ]
+    },
+    "class_orders": {
+      "torsion_generator": 2,
+      "twice_torsion": 1,
+      "mixed_torsion": 10,
+      "boundary_class": 1,
+      "zero_cycle": 1
+    }
+  }
+}

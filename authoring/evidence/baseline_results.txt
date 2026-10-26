@@ -1,0 +1,14 @@
+baseline_rank_only atlas_01: FAIL
+baseline_rank_only atlas_02: FAIL
+baseline_rank_only atlas_03: FAIL
+baseline_rank_only atlas_04: FAIL
+baseline_rank_only atlas_05: FAIL
+baseline_rank_only: 0/5 passed
+baseline_unweighted atlas_01: FAIL
+baseline_unweighted atlas_02: FAIL
+baseline_unweighted atlas_03: FAIL
+baseline_unweighted atlas_04: FAIL
+baseline_unweighted atlas_05: FAIL
+baseline_unweighted: 0/5 passed
+
+v5 real-entrypoint baseline: particular-but-nonoptimal filling 2/5 sealed cases, reward 0. Untouched starter 0/5, reward 0. Three simulated shallow methods all reward 0; official new easiness probe has NOT run.

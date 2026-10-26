@@ -1,0 +1,35 @@
+Tolerance calibration for tests/checker.py
+vector=2e-07 scalar=3e-07 energy=4e-07
+ratio = normalized residual / checker tolerance; ratio <= 1 passes that inequality.
+
+[reference]
+atlas_01: ratio=1.60875017e-05 residual=4.82625051e-12 tol=3e-07 check=orth_bh
+atlas_02: ratio=3.36155286e-06 residual=6.72310573e-13 tol=2e-07 check=harmonic_span
+atlas_03: ratio=0.00585765211 residual=1.17153042e-09 tol=2e-07 check=harmonic_span
+atlas_04: ratio=0.000474512749 residual=9.49025498e-11 tol=2e-07 check=harmonic_span
+atlas_05: ratio=2.58648925e-05 residual=5.17297849e-12 tol=2e-07 check=coboundary_subspace
+overall: ratio=0.00585765211 residual=1.17153042e-09 tol=2e-07 case=atlas_03 check=harmonic_span
+
+[independent_correct_kkt_svd]
+atlas_01: ratio=6.63720321e-07 residual=1.32744064e-13 tol=2e-07 check=boundary_subspace
+atlas_02: ratio=4.56697835e-06 residual=9.1339567e-13 tol=2e-07 check=harmonic_span
+atlas_03: ratio=0.00187082522 residual=3.74165045e-10 tol=2e-07 check=harmonic_span
+atlas_04: ratio=0.00235660601 residual=4.71321203e-10 tol=2e-07 check=harmonic_span
+atlas_05: ratio=6.72549997e-05 residual=1.34509999e-11 tol=2e-07 check=harmonic_coclosure
+overall: ratio=0.00235660601 residual=4.71321203e-10 tol=2e-07 case=atlas_04 check=harmonic_span
+
+[direct_nonsymmetric_laplacian_eig]
+atlas_01: ratio=1.60875017e-05 residual=4.82625051e-12 tol=3e-07 check=orth_bh
+atlas_02: ratio=6.89835692e-05 residual=1.37967138e-11 tol=2e-07 check=harmonic_span
+atlas_03: ratio=185.79065 residual=3.71581299e-05 tol=2e-07 check=harmonic_span
+atlas_04: ratio=0.000473267489 residual=9.46534978e-11 tol=2e-07 check=harmonic_span
+atlas_05: ratio=0.17006603 residual=3.4013206e-08 tol=2e-07 check=harmonic_coclosure
+overall: ratio=185.79065 residual=3.71581299e-05 tol=2e-07 case=atlas_03 check=harmonic_span
+
+[pinv_normal_equations]
+atlas_01: ratio=0.000756502172 residual=2.26950652e-10 tol=3e-07 check=orth_bh
+atlas_02: ratio=2.77464536e-05 residual=8.32393607e-12 tol=3e-07 check=orth_bh
+atlas_03: ratio=24.1098655 residual=4.82197309e-06 tol=2e-07 check=harmonic_span
+atlas_04: ratio=0.0169038614 residual=3.38077228e-09 tol=2e-07 check=harmonic_span
+atlas_05: ratio=303.199292 residual=6.06398583e-05 tol=2e-07 check=harmonic_coclosure
+overall: ratio=303.199292 residual=6.06398583e-05 tol=2e-07 case=atlas_05 check=harmonic_coclosure

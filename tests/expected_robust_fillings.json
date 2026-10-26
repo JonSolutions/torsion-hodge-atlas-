@@ -1,0 +1,344 @@
+{
+  "atlas_01": [
+    {
+      "name": "pair_1",
+      "left_coefficients": [
+        -1,
+        1,
+        -1,
+        -1,
+        2,
+        2,
+        1
+      ],
+      "right_coefficients": [
+        0,
+        -1,
+        -1,
+        -1,
+        0,
+        -1,
+        -2
+      ],
+      "worst_scaled_energy": [
+        17160,
+        67
+      ],
+      "total_scaled_energy": [
+        197759341,
+        314766
+      ]
+    },
+    {
+      "name": "pair_2",
+      "left_coefficients": [
+        2,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "right_coefficients": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "worst_scaled_energy": [
+        17656,
+        67
+      ],
+      "total_scaled_energy": [
+        401163797,
+        629532
+      ]
+    }
+  ],
+  "atlas_02": [
+    {
+      "name": "pair_1",
+      "left_coefficients": [
+        -1,
+        0,
+        0,
+        1,
+        2,
+        -1,
+        -1
+      ],
+      "right_coefficients": [
+        1,
+        -1,
+        -1,
+        -2,
+        -1,
+        -1,
+        -2
+      ],
+      "worst_scaled_energy": [
+        3285,
+        13
+      ],
+      "total_scaled_energy": [
+        14114705,
+        22243
+      ]
+    },
+    {
+      "name": "pair_2",
+      "left_coefficients": [
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "right_coefficients": [
+        -1,
+        1,
+        1,
+        0,
+        -2,
+        1,
+        -1
+      ],
+      "worst_scaled_energy": [
+        335,
+        13
+      ],
+      "total_scaled_energy": [
+        76049,
+        1131
+      ]
+    }
+  ],
+  "atlas_03": [
+    {
+      "name": "pair_1",
+      "left_coefficients": [
+        6,
+        -1,
+        0,
+        0,
+        1,
+        -6,
+        0,
+        2,
+        -5,
+        0,
+        4,
+        -4
+      ],
+      "right_coefficients": [
+        2,
+        0,
+        -1,
+        -4,
+        1,
+        5,
+        -1,
+        0,
+        3,
+        0,
+        1,
+        1
+      ],
+      "worst_scaled_energy": [
+        16733,
+        16
+      ],
+      "total_scaled_energy": [
+        542875099,
+        194928
+      ]
+    },
+    {
+      "name": "pair_2",
+      "left_coefficients": [
+        -2,
+        1,
+        2,
+        1,
+        0,
+        -3,
+        2,
+        2,
+        0,
+        0,
+        4,
+        0
+      ],
+      "right_coefficients": [
+        7,
+        1,
+        1,
+        2,
+        -1,
+        -12,
+        0,
+        1,
+        -5,
+        -1,
+        3,
+        -3
+      ],
+      "worst_scaled_energy": [
+        76040,
+        93
+      ],
+      "total_scaled_energy": [
+        3171110935,
+        1364496
+      ]
+    }
+  ],
+  "atlas_04": [
+    {
+      "name": "pair_1",
+      "left_coefficients": [
+        0,
+        0
+      ],
+      "right_coefficients": [
+        0,
+        0
+      ],
+      "worst_scaled_energy": [
+        0,
+        1
+      ],
+      "total_scaled_energy": [
+        0,
+        1
+      ]
+    }
+  ],
+  "atlas_05": [
+    {
+      "name": "pair_1",
+      "left_coefficients": [
+        0,
+        -1,
+        -1,
+        -5,
+        1,
+        0,
+        0,
+        -1,
+        2,
+        2,
+        -1,
+        0,
+        3,
+        1,
+        1
+      ],
+      "right_coefficients": [
+        0,
+        -5,
+        -2,
+        6,
+        5,
+        -1,
+        0,
+        1,
+        -2,
+        2,
+        -1,
+        -4,
+        8,
+        2,
+        1
+      ],
+      "worst_scaled_energy": [
+        178112,
+        325
+      ],
+      "total_scaled_energy": [
+        3343619518,
+        2313675
+      ]
+    },
+    {
+      "name": "pair_2",
+      "left_coefficients": [
+        0,
+        3,
+        2,
+        -4,
+        -2,
+        5,
+        -2,
+        -2,
+        1,
+        -1,
+        1,
+        0,
+        -5,
+        -2,
+        1
+      ],
+      "right_coefficients": [
+        0,
+        0,
+        1,
+        3,
+        0,
+        -3,
+        1,
+        0,
+        -2,
+        1,
+        1,
+        2,
+        4,
+        -1,
+        -2
+      ],
+      "worst_scaled_energy": [
+        267884,
+        325
+      ],
+      "total_scaled_energy": [
+        5222234936,
+        2313675
+      ]
+    }
+  ],
+  "example": [
+    {
+      "name": "pair_1",
+      "left_coefficients": [
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "right_coefficients": [
+        0,
+        -3,
+        -2,
+        0,
+        -4,
+        -3
+      ],
+      "worst_scaled_energy": [
+        13106,
+        59
+      ],
+      "total_scaled_energy": [
+        1659777,
+        3835
+      ]
+    }
+  ]
+}
